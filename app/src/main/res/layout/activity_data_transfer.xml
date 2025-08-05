@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@color/background">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Калькулятор времени передачи данных"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="@color/light_font"
+        android:paddingBottom="16dp"
+        android:layout_gravity="center_horizontal"/>
+
+    <EditText
+        android:id="@+id/dataSizeInput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Размер данных (МБ)"
+        android:textColorHint="@color/white"
+        android:inputType="numberDecimal"
+        android:background="@drawable/input_border"
+        android:textColor="@color/white"
+        android:padding="12dp"/>
+
+    <EditText
+        android:id="@+id/speedInput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Скорость (Мбит/с)"
+        android:textColorHint="@color/white"
+        android:inputType="numberDecimal"
+        android:background="@drawable/input_border"
+        android:textColor="@color/white"
+        android:padding="12dp"
+        android:layout_marginTop="10dp"/>
+
+    <Button
+        android:id="@+id/calculateButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Рассчитать"
+        android:backgroundTint="@color/button_bg"
+        android:textColor="@color/white"
+        android:layout_marginTop="16dp"/>
+
+    <TextView
+        android:id="@+id/resultOutput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Результат:"
+        android:textSize="18sp"
+        android:textColor="@color/light_font"
+        android:paddingTop="16dp"/>
+</LinearLayout>

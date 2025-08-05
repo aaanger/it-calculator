@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@color/background">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Расчёт PoE"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="@color/light_font"
+        android:layout_gravity="center_horizontal"
+        android:paddingBottom="16dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Длина кабеля (м):"
+        android:textColor="@color/light_font"
+        android:textSize="16sp" />
+
+    <EditText
+        android:id="@+id/length_input"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="например, 50"
+        android:inputType="numberDecimal"
+        android:background="@drawable/input_border"
+        android:textColor="@color/white"
+        android:padding="12dp"
+        android:layout_marginBottom="12dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Напряжение питания (В):"
+        android:textColor="@color/light_font"
+        android:textSize="16sp" />
+
+    <EditText
+        android:id="@+id/voltage_input"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="например, 48"
+        android:inputType="numberDecimal"
+        android:background="@drawable/input_border"
+        android:textColor="@color/white"
+        android:padding="12dp"
+        android:layout_marginBottom="12dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Количество устройств:"
+        android:textColor="@color/light_font"
+        android:textSize="16sp" />
+
+    <EditText
+        android:id="@+id/device_count_input"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="например, 4"
+        android:inputType="number"
+        android:background="@drawable/input_border"
+        android:textColor="@color/white"
+        android:padding="12dp"
+        android:layout_marginBottom="12dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Тип кабеля:"
+        android:textColor="@color/light_font"
+        android:textSize="16sp" />
+
+    <Spinner
+        android:id="@+id/cable_type_spinner"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:popupBackground="@color/white"
+        android:layout_marginBottom="16dp"
+        android:background="@drawable/input_border"
+        android:padding="8dp"
+        android:spinnerMode="dropdown" />
+
+    <Button
+        android:id="@+id/calculate_button"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Рассчитать"
+        android:backgroundTint="@color/button_bg"
+        android:textColor="@color/white"
+        android:layout_marginBottom="16dp" />
+
+    <TextView
+        android:id="@+id/result_output"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Результат:"
+        android:textSize="18sp"
+        android:textColor="@color/light_font"
+        android:paddingTop="16dp" />
+</LinearLayout>
